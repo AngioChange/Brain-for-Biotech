@@ -13,7 +13,7 @@ In order to install BfBio, you will need to clone this repository:
 git clone https://github.com/AngioChange/Brain-for-Biotech
 cd Brain-for-Biotech
 ```
-The easiest way to prepare the environment with all required packages is to use [conda](docs.conda.io/projects/conda/en/latest/user-guide/install/index.html). You can create the proper environment with:
+The easiest way to prepare the environment with all required packages is to use [conda](docs.conda.io/projects/conda/en/latest/user-guide/install/index.html). You can create a proper environment with:
 
 ```
 conda env create -n BfBio -f BfBio.yaml
@@ -37,7 +37,7 @@ BfBio builds its networks from two kinds of sources.
 
 **Input files.** By default the database files are read from the `databases/` folder: `9606.protein.links.v12.0.txt`, `9606.protein.links.detailed.v12.0.txt` and `9606.protein.info.v12.0.txt` for STRING, `BIOGRID-ALL-4.4.246.tab3.zip` for BioGRID and `ConsensusPathDB_human_PPI` for ConsensusPathDB. They can be downloaded from the websites of these databases.
 
-**GeneCards.** GeneCards data were obtained under a non-commercial use agreement and cannot be redistributed: the GeneCards network and the alias file derived from GeneCards are not part of this repository. To rebuild the network, request the data from [GeneCards](https://www.genecards.org), set `path_original_GeneCards_data` in the GeneCards cell of `Processing the annotation-based databases.ipynb` to the folder that holds the `.json` files, and run that cell: it builds the network file and the graph `graphs/databases/graph_GeneCards.graphml`. GeneCards is not required to run BfBio: the integrated network described in the manuscript combines STRING and one co-expression network. The alias file `PubmedSearch/Aliases.csv` has two columns, `genes` (gene symbol) and `aliases` (a list of aliases); any table with these two columns can be used in its place.
+**GeneCards.** GeneCards data were obtained under a non-commercial use agreement and cannot be redistributed: the GeneCards network is not part of this repository. To rebuild the network, request the data from [GeneCards](https://www.genecards.org), set `path_original_GeneCards_data` in the GeneCards cell of `Processing the annotation-based databases.ipynb` to the folder that holds the `.json` files, and run that cell: it builds the network file and the graph `graphs/databases/graph_GeneCards.graphml`. GeneCards is not required to run BfBio: the integrated network described in the manuscript combines STRING and one co-expression network. The alias file `PubmedSearch/Aliases.csv` has two columns, `genes` (gene symbol) and `aliases` (a list of aliases); any table with these two columns can be used in its place.
 
 ## Evaluating a prioritization
 The quality of a ranking is measured by how well it recovers training genes that were held out. The workflow is in `Matched and nested evaluation.ipynb`.
