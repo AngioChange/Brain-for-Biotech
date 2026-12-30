@@ -1,0 +1,25 @@
+name: BfBio
+channels:
+  - anaconda
+  - defaults
+  - main
+  - conda-forge
+dependencies:
+  - python
+  - biopython
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - matplotlib
+  - seaborn
+  - networkx
+  - jupyterlab
+  - pyyaml
+  - requests
+  - tqdm
+  - pyfiglet
+  - ipykernel
+  - sympy
+  - anndata
+
